@@ -152,7 +152,7 @@ src안의 폴더 구조는 다음과 같습니다.
 ## 환경 세팅 - 로컬 환경
 
 
-### npm 설치
+### npm
 
 저희 플랫폼은 npm(Node Package Manager)으로 Node.js 버전을 관리합니다.
 
