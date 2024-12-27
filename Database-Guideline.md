@@ -13,13 +13,7 @@
 <br>
 
 # ERD
-![Alt text](https://dbdiagram.io/d/6703692cfb079c7ebd8a2e8e)
-## Scheme
-![Alt text](/Assets/SUCPI_scheme/SUCPI_scheme_page-0001.jpg)
-![Alt text](/Assets/SUCPI_scheme/SUCPI_scheme_page-0002.jpg)
-## Lostnfound
-![Alt text](/Assets/lostnfound/lostnfound_page-0001.jpg)
-![Alt text](/Assets/lostnfound/lostnfound_page-0002.jpg)
+
 
 
 
