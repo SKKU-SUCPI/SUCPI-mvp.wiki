@@ -14,6 +14,13 @@
 
 # ERD
 
+Link: [DB 명세서][DBLINK]
+
+[DBLINK]: https://dbdiagram.io/d/6703692cfb079c7ebd8a2e8e
+
+<br>
+<br>
+
 
 
 
